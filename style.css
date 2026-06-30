@@ -1,0 +1,149 @@
+.container{
+    color:aliceblue;
+    background-color:rgb(35, 35, 129);
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+    
+}
+.container p{
+    font-size: 15px;
+    font-style: italic;
+}
+.hero{
+    font-size: 20px;
+    text-align: center;
+    background-color:rgb(232, 232, 240);
+    padding: 10px;
+    margin-top: 15px;
+}
+#education {
+    background: #dff0ff;
+    padding: 40px 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#education h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.edu-card {
+    width: 70%;
+    max-width: 700px;
+    margin: 15px auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.edu-card p {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+#skills {
+    background: #83c5d3;
+    padding: 40px 10px;
+    text-align: center;
+    margin-top: 30px;
+
+}
+#skills h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+
+}
+.skills-card {
+    width: 70%;
+    max-width: 700px;
+    margin: 15px auto;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+.skills-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.skills-card p {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+#projects {
+    background: #f0f0f0;
+    padding: 40px 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+#projects h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+}
+.proj-card {
+    width: 70%;
+    max-width: 700px;
+    margin: 15px auto;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+.proj-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.proj-card p {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+#contact {
+    background: #dff0ff;
+    padding: 40px 10px;
+    text-align: center;
+    margin-top: 30px;
+}
+#contact h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000;
+}
+.contact-card {
+    width: 70%;
+    max-width: 700px;
+    margin: 15px auto;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.contact-card p {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
